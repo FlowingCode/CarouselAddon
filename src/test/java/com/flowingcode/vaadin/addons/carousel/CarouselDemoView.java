@@ -38,6 +38,7 @@ public class CarouselDemoView extends TabbedDemo {
     addDemo(AutoProgressDemo.class);
     addDemo(SlideButtonsDemo.class);
     addDemo(CustomThemeDemo.class);
+    addDemo(PartsStylingDemo.class);
     setSizeFull();
   }
 
