@@ -48,7 +48,7 @@ public class CustomThemeDemo extends VerticalLayout {
         new Slide(
             CarouselDemoView.createSlideContent(
                 "Slide 3",
-                "https://www.flowingcode.com/wp-content/uploads/2020/04/photo4blog-300x300.jpg"));
+                "https://www.flowingcode.com/wp-content/uploads/2020/04/photo4blog.jpg"));
     Slide s4 =
         new Slide(
             CarouselDemoView.createSlideContent(
