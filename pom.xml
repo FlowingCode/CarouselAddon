@@ -215,11 +215,11 @@
                     <supportedPackagings>
                         <supportedPackaging>jar</supportedPackaging>
                     </supportedPackagings>
-                    <webAppConfig>
+                    <webApp>
                         <resourceBases>
 	                        <resourceBase>src/test/resources/META-INF/resources</resourceBase>
 	                    </resourceBases>
-	                </webAppConfig>
+	                </webApp>
                 </configuration>
             </plugin>
             <plugin>
