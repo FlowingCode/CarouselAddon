@@ -1,0 +1,16 @@
+/* Available parts: container, slides, dots, indicator, dot */
+
+fc-l2t-paper-slider[theme~="branded"]::part(dots) {
+  left: 5%;
+  transform: none;
+}
+
+fc-l2t-paper-slider[theme~="branded"]::part(dot) {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 2px;
+}
+
+fc-l2t-paper-slider[theme~="branded"]::part(indicator) {
+  background: darkorange;
+  border-radius: 2px;
+}
