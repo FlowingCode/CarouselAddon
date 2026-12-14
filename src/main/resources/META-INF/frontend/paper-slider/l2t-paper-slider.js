@@ -173,14 +173,14 @@ Polymer$0({
         display: inline-block;
       }
     </style>
-    <div id="container" class="slider" data-pos\$="[[position]]">
-      <div class="slider__slides mouseup">
+    <div id="container" class="slider" part="container" data-pos\$="[[position]]">
+      <div class="slider__slides mouseup" part="slides">
         <slot></slot>
       </div>
-      <div role="menubar" hidden\$="[[hideNav]]" class="slider__dots">
-        <span class="slider__indicator"></span>
+      <div role="menubar" hidden\$="[[hideNav]]" class="slider__dots" part="dots">
+        <span class="slider__indicator" part="indicator"></span>
         <template is="dom-repeat" items="[[_totalDots]]">
-          <span tabindex="0" role="menuitemradio" aria-checked="false" class="slider__dot" aria-posinset\$="[[_increment(item)]]"></span>
+          <span tabindex="0" role="menuitemradio" aria-checked="false" class="slider__dot" part="dot" aria-posinset\$="[[_increment(item)]]"></span>
         </template>
       </div>
     </div>
